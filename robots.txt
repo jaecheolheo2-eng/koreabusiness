@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Naver and Daum crawlers (follow the default rules above)
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+Sitemap: https://www.koreapartner.biz/sitemap.xml
