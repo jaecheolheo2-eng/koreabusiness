@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgGlow" cx="76%" cy="44%" r="55%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#0f2347" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#071124" stop-opacity="0.96"/>
+    </radialGradient>
+    <radialGradient id="koreaHub" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arcGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="60%" stop-color="#fbbf24" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#fef08a" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep navy base -->
+  <rect width="1600" height="900" fill="#071124"/>
+  <rect width="1600" height="900" fill="url(#bgGlow)"/>
+
+  <!-- Subtle latitude/longitude grid -->
+  <g stroke="#38bdf8" stroke-opacity="0.08" stroke-width="1" fill="none">
+    <line x1="0" y1="150" x2="1600" y2="150"/>
+    <line x1="0" y1="300" x2="1600" y2="300"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="0" y1="750" x2="1600" y2="750"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <!-- Stylized World Map Continents -->
+  <g fill="#60a5fa" fill-opacity="0.16" stroke="#93c5fd" stroke-opacity="0.28" stroke-width="1.2">
+    <!-- North America -->
+    <path d="M110,165 L230,130 L345,145 L415,195 L385,265 L350,315 L295,355 L265,410 L235,405 L215,345 L165,310 L130,245 Z"/>
+    <!-- Greenland -->
+    <path d="M445,85 L525,75 L555,125 L505,165 L455,140 Z"/>
+    <!-- South America -->
+    <path d="M315,435 L385,455 L435,525 L415,615 L365,715 L335,765 L305,720 L295,610 L280,520 Z"/>
+    <!-- Europe -->
+    <path d="M675,155 L765,135 L845,155 L865,215 L815,260 L745,270 L690,245 L665,205 Z"/>
+    <!-- Africa -->
+    <path d="M685,305 L785,295 L865,340 L905,415 L880,515 L830,615 L775,665 L735,610 L710,510 L665,430 L655,360 Z"/>
+    <!-- Asia -->
+    <path d="M865,145 L1035,125 L1225,145 L1365,190 L1345,275 L1280,335 L1235,385 L1175,435 L1115,415 L1065,465 L1015,425 L955,395 L895,340 L855,265 Z"/>
+    <!-- Japan -->
+    <path d="M1325,310 L1350,295 L1365,335 L1340,375 L1320,360 Z"/>
+    <!-- Southeast Asia Islands -->
+    <path d="M1165,495 L1225,505 L1245,535 L1185,535 Z"/>
+    <path d="M1260,475 L1295,485 L1290,520 L1255,510 Z"/>
+    <!-- Australia / Oceania -->
+    <path d="M1215,595 L1335,585 L1395,645 L1375,725 L1295,745 L1225,705 L1205,645 Z"/>
+    <path d="M1445,720 L1475,705 L1485,740 L1455,755 Z"/>
+  </g>
+
+  <!-- Global Trade / Business Connection Arcs Converging on South Korea (1278, 342) -->
+  <g fill="none" stroke="url(#arcGold)" stroke-width="2" stroke-dasharray="6 5" opacity="0.82">
+    <!-- New York / US East -> Seoul -->
+    <path d="M340,290 Q780,75 1278,342"/>
+    <!-- San Francisco / US West -> Seoul -->
+    <path d="M190,305 Q720,115 1278,342"/>
+    <!-- London / Europe -> Seoul -->
+    <path d="M720,210 Q1010,120 1278,342"/>
+    <!-- Dubai / Middle East -> Seoul -->
+    <path d="M945,380 Q1120,285 1278,342"/>
+    <!-- Singapore -> Seoul -->
+    <path d="M1185,510 Q1255,445 1278,342"/>
+    <!-- Sydney -> Seoul -->
+    <path d="M1365,705 Q1385,520 1278,342"/>
+    <!-- Shanghai / Beijing -> Seoul -->
+    <path d="M1195,355 Q1240,320 1278,342"/>
+    <!-- Tokyo -> Seoul -->
+    <path d="M1342,340 Q1310,322 1278,342"/>
+  </g>
+
+  <!-- Global City Nodes -->
+  <g fill="#38bdf8" filter="url(#glow)">
+    <circle cx="340" cy="290" r="4.5"/>
+    <circle cx="190" cy="305" r="4"/>
+    <circle cx="720" cy="210" r="4.5"/>
+    <circle cx="945" cy="380" r="4"/>
+    <circle cx="1185" cy="510" r="4.5"/>
+    <circle cx="1365" cy="705" r="4"/>
+    <circle cx="1195" cy="355" r="4"/>
+    <circle cx="1342" cy="340" r="4"/>
+  </g>
+
+  <!-- South Korea Hub Glow on World Map -->
+  <circle cx="1278" cy="342" r="56" fill="url(#koreaHub)"/>
+  <circle cx="1278" cy="342" r="22" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-opacity="0.7"/>
+  <circle cx="1278" cy="342" r="7" fill="#fef08a" filter="url(#glow)"/>
+
+  <!-- Highlighted Korea Map Inset (Right Side) -->
+  <g transform="translate(1315, 420)">
+    <rect x="0" y="0" width="235" height="295" rx="18" fill="#0b1830" fill-opacity="0.72" stroke="#c59b47" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="118" y="30" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">SOUTH KOREA HUB</text>
+    <!-- Stylized Korean Peninsula Silhouette -->
+    <g transform="translate(62, 48) scale(1.08)">
+      <path d="M46,6 L62,14 L74,30 L70,48 L78,66 L86,88 L90,114 L84,142 L74,166 L58,180 L40,184 L26,174 L22,154 L16,134 L22,114 L18,92 L24,72 L18,52 L28,34 L36,18 Z"
+            fill="#c59b47" fill-opacity="0.28" stroke="#fde68a" stroke-width="2"/>
+      <!-- Jeju Island -->
+      <ellipse cx="44" cy="204" rx="13" ry="6" fill="#c59b47" fill-opacity="0.32" stroke="#fde68a" stroke-width="1.5"/>
+      <!-- Seoul Marker -->
+      <circle cx="44" cy="96" r="14" fill="url(#koreaHub)"/>
+      <circle cx="44" cy="96" r="4.5" fill="#fef08a"/>
+      <text x="58" y="100" fill="#ffffff" font-family="Inter, sans-serif" font-size="11" font-weight="700">SEOUL</text>
+      <!-- Busan Marker -->
+      <circle cx="76" cy="158" r="3.5" fill="#38bdf8"/>
+      <text x="84" y="162" fill="#93c5fd" font-family="Inter, sans-serif" font-size="9.5" font-weight="600">BUSAN</text>
+    </g>
+    <text x="118" y="278" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">FDI · TAX · K-IFRS · TRADE</text>
+  </g>
+</svg>
