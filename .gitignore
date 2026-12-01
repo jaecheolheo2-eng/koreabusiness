@@ -1,0 +1,8 @@
+# Marketing data and generated presentation files stay local
+google-ads-campaign-import.csv
+google-ads-campaign-import_v2.csv
+*.xlsx
+구글키워드 20261128.txt
+*.pptx
+*.ppsx
+Thumbs.db
